@@ -82,3 +82,4 @@
 {"errors": [], "events_added": 113, "feeds_failed": 0, "feeds_ok": 14, "feeds_skipped_rate_limit": 0, "feeds_total": 14, "items_seen": 400, "observations_added": 10, "ran_at": "2026-12-28T17:44:40+00:00", "skipped_sources": []}
 {"errors": [], "events_added": 81, "feeds_failed": 0, "feeds_ok": 14, "feeds_skipped_rate_limit": 0, "feeds_total": 14, "items_seen": 400, "observations_added": 10, "ran_at": "2026-12-29T01:16:22+00:00", "skipped_sources": []}
 {"errors": [], "events_added": 108, "feeds_failed": 0, "feeds_ok": 14, "feeds_skipped_rate_limit": 0, "feeds_total": 14, "items_seen": 400, "observations_added": 10, "ran_at": "2026-12-29T08:22:59+00:00", "skipped_sources": []}
+{"errors": [], "events_added": 97, "feeds_failed": 0, "feeds_ok": 14, "feeds_skipped_rate_limit": 0, "feeds_total": 14, "items_seen": 400, "observations_added": 10, "ran_at": "2026-12-29T16:47:38+00:00", "skipped_sources": []}
