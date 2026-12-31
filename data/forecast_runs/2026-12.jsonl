@@ -88,3 +88,4 @@
 {"checked_at": "2026-12-30T10:40:44.105507+00:00", "issued": 0, "last_run_at": "2026-12-30T10:40:38+00:00", "reason": "insufficient_history_or_no_recent_collection"}
 {"checked_at": "2026-12-30T18:03:10.294482+00:00", "issued": 0, "last_run_at": "2026-12-30T18:03:04+00:00", "reason": "insufficient_history_or_no_recent_collection"}
 {"checked_at": "2026-12-30T23:36:42.823776+00:00", "issued": 0, "last_run_at": "2026-12-30T23:36:37+00:00", "reason": "insufficient_history_or_no_recent_collection"}
+{"checked_at": "2026-12-31T03:53:21.120510+00:00", "issued": 0, "last_run_at": "2026-12-31T03:53:15+00:00", "reason": "insufficient_history_or_no_recent_collection"}
